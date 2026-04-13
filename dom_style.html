@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="main">This is main line</h1>
+    <h2 id="sub">this is subline</h2>
+    <button style="background-color: blue;" onclick="change()" class="main">click ME !</button>
+    <script>
+      let change=()=>{
+
+        let main=document.querySelectorAll(".main");
+        main.forEach((ele)=>{
+        ele.style.color="white";
+        ele.style.background="red";
+        document.body.style.background='black';
+        document.body.style.color="white";
+        });
+        console.log(main);
+    };
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<button onclick="
+  cartQuantity += 1;
+  document.querySelector('#cart-summary').innerHTML =
+  `Your bag has ${cartQuantity} items`;
+">
+  Add to Bag
+</button>
+
+&nbsp;&nbsp;
+
+<button onclick="
+  cartQuantity -= 1;
+  document.querySelector('#cart-summary').innerHTML =
+  `Your bag has ${cartQuantity} items`;
+">
+  Move to Bag
+</button>
+
+&nbsp;&nbsp;
+
+<button onclick="
+  cartQuantity += 2;
+  document.querySelector('#cart-summary').innerHTML =
+  `Your bag has ${cartQuantity} items`;
+">
+  Add 1 + 1 bag in item
+</button>
+
+<h1 id="cart-summary"></h1>
+
+<script>
+let cartQuantity = 0;
+
+document.querySelector('#cart-summary').innerHTML =
+  `Your bag has ${cartQuantity} items`;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Selector</title>
+    <!-- script -->
+     <!-- <script>
+        console.log("Hello");
+     </script> -->
+</head>
+<body>
+    <h1 id="hh"> These are the adixoo</h1>
+
+    <h2 class="h2h">hello g kaise ho aap sb </h2>
+    <h2 class="h2h">hello g kaise ho aap sb </h2>
+    <h2 class="h2h">hello g kaise ho aap sb </h2>
+    <h2 class="h2h">hello g kaise ho aap sb </h2>
+    <h2 class="h2h">hello g kaise ho aap sb </h2>
+    <h2 class="h2h">hello g kaise ho aap sb </h2>
+    <script>
+        console.log("Hello g hm body ke andar hai")
+        let ht=document.documentElement;
+        let bd=document.body;
+        let he=document.head;
+
+        // console.log(ht);
+        // console.log(he);
+        // console.log(bd);
+        // let h1=document.getElementById("hh");
+        //  console.log(h1);
+        //  h1.innerHTML="Thise is adixoo team";
+        //  h1.style.color="red"
+        //  h1.style.background="blue"
+
+        // let ob=document.getElementsByClassName("h2h");
+        // for(let ele of ob){
+        //     console.log(ele);
+        //     ele.style.color="white"
+        //     ele.style.background="green";
+        // }
+        let q=document.querySelector("hh");
+        console.log(q);
+        let qa=document.querySelectorAll(".h2h");
+        for (let ele of qa){
+            console.log(ele);
+        }
+
+
+
+    </script>
+</body>
+</html>
